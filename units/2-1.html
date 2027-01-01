@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데이터 변환과 품질 검증 쉬운 설명과 문제 | 빅데이터분석기사 필기 빅분기랩</title>
+<meta name="description" content="빅데이터분석기사 필기 2과목 데이터 변환과 품질 검증. 분석할 수 있는 모양으로 바꾸고 믿을 만한지 확인해요. 냉장고에서 재료를 꺼내 바로 볶지는 않죠. 씻고, 상한 부분을 버리고, 한입 크기로 썰어요. 재료 손질이 나쁘면 아무리 좋은 요리사도 맛을 낼 수 없어요. 분…">
+<!-- seo -->
+<link rel="canonical" href="https://huuq1983.github.io/bigdata-study/units/2-1.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="빅분기랩">
+<meta property="og:title" content="데이터 변환과 품질 검증 쉬운 설명과 문제 | 빅데이터분석기사 필기 빅분기랩">
+<meta property="og:description" content="빅데이터분석기사 필기 2과목 데이터 변환과 품질 검증. 분석할 수 있는 모양으로 바꾸고 믿을 만한지 확인해요. 냉장고에서 재료를 꺼내 바로 볶지는 않죠. 씻고, 상한 부분을 버리고, 한입 크기로 썰어요. 재료 손질이 나쁘면 아무리 좋은 요리사도 맛을 낼 수 없어요. 분…">
+<meta property="og:url" content="https://huuq1983.github.io/bigdata-study/units/2-1.html">
+<meta property="og:image" content="https://huuq1983.github.io/bigdata-study/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /seo -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "데이터 변환과 품질 검증", "description": "분석할 수 있는 모양으로 바꾸고 믿을 만한지 확인해요.", "inLanguage": "ko", "isAccessibleForFree": true, "learningResourceType": "이론과 연습 문제", "url": "https://huuq1983.github.io/bigdata-study/units/2-1.html", "isPartOf": {"@type": "WebSite", "name": "빅분기랩", "url": "https://huuq1983.github.io/bigdata-study/"}}</script>
+<link rel="icon" type="image/svg+xml" href="../icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="logo" href="../#home"><img src="../logo.svg" alt="빅분기랩 홈" width="171" height="50"></a>
+<nav id="nav" aria-label="주 메뉴"><a href="../#home">홈</a><a href="../#plan">학습계획</a><a href="./">이론</a><a href="../#quiz">랜덤 퀴즈</a><a href="../#mock">모의고사</a><a href="../#notes">오답노트</a><a href="../#words">용어설명</a><a href="../#cram">시험 직전 정리</a></nav>
+</div></header>
+<main id="app"><div class="in page"><article class="read"><p class="s"><a href="./">이론</a> / 2과목 빅데이터 탐색 / <span class="f f3">출제 : 자주</span></p><h1>2-1 데이터 변환과 품질 검증</h1><p style="font-size:19px">분석할 수 있는 모양으로 바꾸고 믿을 만한지 확인해요.</p>
+<div class="easy"><b>쉽게 말하면</b><p>냉장고에서 재료를 꺼내 바로 볶지는 않죠. 씻고, 상한 부분을 버리고, 한입 크기로 썰어요. 재료 손질이 나쁘면 아무리 좋은 요리사도 맛을 낼 수 없어요. 분석도 똑같아서, 전체 시간의 절반이 훨씬 넘게 데이터를 다듬는 데 쓰인다고들 해요.</p></div><details class="words"><summary>이 단원에 나오는 기본 용어 4개 풀이</summary><p class="s">모르는 낱말이 있으면 여기서 먼저 확인하세요. 단원에서 새로 배우는 말은 본문에서 설명해요. <a href="../#words">전체 용어 보기</a></p><dl class="wl"><div><dt>데이터 <small class="ab">(Data)</small></dt><dd>관찰하거나 재어서 모은 값이에요. 숫자, 글자, 사진이 모두 데이터예요.</dd></div><div><dt>변수</dt><dd>사람이나 물건마다 달라지는 값이에요. 키, 점수, 기온이 모두 변수예요.</dd></div><div><dt>모형 <small class="ab">(Model)</small></dt><dd>현실을 간단한 식이나 규칙으로 줄여 나타낸 것이에요. 모델이라고도 해요.</dd></div><div><dt>잡음</dt><dd>뜻 없이 섞여 든 작은 오르내림이에요.</dd></div></dl></details><nav class="toc" aria-label="이 단원의 차례"><b>이 단원의 차례</b><ol><li><a href="#s0">데이터를 다듬는 순서</a></li><li><a href="#s4">변환 기술 다섯 가지</a></li><li><a href="#s9">믿을 만한 데이터인가: 품질</a></li><li><a href="#key">핵심 정리</a></li></ol></nav><h2 class="sec" id="s0">데이터를 다듬는 순서</h2><div class="scroll"><table><tbody><tr><th>일</th><th>하는 것</th><th>보기</th></tr><tr><td><b>정제(Cleansing)</b></td><td>빠진 값, 틀린 값, 겹친 값을 고쳐요</td><td>나이 "−3"을 확인해 고치기</td></tr><tr><td><b>통합(Integration)</b></td><td>여러 곳의 데이터를 합쳐요</td><td>회원 표와 주문 표 잇기</td></tr><tr><td><b>축소(Reduction)</b></td><td>쓸 만큼만 남겨요</td><td>필요 없는 변수 빼기</td></tr><tr><td><b>변환(Transformation)</b></td><td>분석하기 좋은 모양으로 바꿔요</td><td>"1,200원"을 숫자 1200으로</td></tr></tbody></table></div><h3>모양이 다른 데이터는 어떻게 바꾸나요</h3><ul><li><b>비정형과 반정형</b>은 먼저 필요한 부분을 뽑아 행과 열이 있는 표로 만들어요. 이것을 파싱(Parsing)이라고 해요.</li><li><b>자료형</b>을 맞춰요. 날짜가 글자로 들어 있으면 "언제부터 며칠 지났나"를 셀 수 없어요.</li><li><b>단위</b>를 맞춰요. 어떤 가게는 천 원, 어떤 가게는 원으로 적었다면 그대로 더하면 안 돼요.</li></ul><h2 class="sec" id="s4">변환 기술 다섯 가지</h2><div class="scroll"><table><tbody><tr><th>기술</th><th>하는 일</th><th>보기</th></tr><tr><td><b>평활화(Smoothing)</b></td><td>들쭉날쭉한 잡음을 부드럽게 해요</td><td>7일 이동평균</td></tr><tr><td><b>집계(Aggregation)</b></td><td>여러 값을 요약해요</td><td>하루 매출을 달마다 합치기</td></tr><tr><td><b>일반화(Generalization)</b></td><td>더 넓은 개념으로 바꿔요</td><td>주소를 시와 도로</td></tr><tr><td><b>정규화(Normalization)</b></td><td>정해진 구간으로 맞춰요</td><td>모든 값을 0~1로</td></tr><tr><td><b>속성 생성(Attribute Construction)</b></td><td>가진 변수로 새 변수를 만들어요</td><td>키와 몸무게로 체질량지수</td></tr></tbody></table></div><h3>묶어서 합치고, 돌려서 보기</h3><pre>import pandas as pd
+d = pd.DataFrame({'지역': ['서울', '서울', '부산', '부산'],
+                  '월': ['1월', '2월', '1월', '2월'],
+                  '매출': [10, 12, 7, 9]})
+print(d.groupby('지역')['매출'].sum())
+print(d.pivot(index='지역', columns='월', values='매출'))
+
+# 실행 결과
+지역
+부산    16
+서울    22
+Name: 매출, dtype: int64
+월   1월  2월
+지역
+부산   7   9
+서울  10  12</pre><p><code>groupby</code>는 지역이 같은 줄끼리 모아 합을 구했어요. <code>pivot</code>은 세로로 길던 표를 지역과 월이 만나는 표로 돌렸어요. 숫자는 그대로이고 모양만 달라졌어요.</p><h2 class="sec" id="s9">믿을 만한 데이터인가: 품질</h2><p>품질이 나쁜 데이터로 만든 모형은 결과도 나빠요. "쓰레기를 넣으면 쓰레기가 나온다"는 말이 있어요. 품질은 이런 눈으로 살펴요.</p><div class="scroll"><table><tbody><tr><th>기준</th><th>물음</th><th>어긋난 보기</th></tr><tr><td><b>완전성</b></td><td>꼭 있어야 할 값이 다 있나요</td><td>전화번호가 비어 있어요</td></tr><tr><td><b>유일성</b></td><td>겹친 것이 없나요</td><td>같은 회원이 두 번 들어 있어요</td></tr><tr><td><b>유효성</b></td><td>정한 모양과 범위를 지키나요</td><td>생년월일이 13월이에요</td></tr><tr><td><b>일관성</b></td><td>여러 곳의 값이 서로 맞나요</td><td>한 표는 탈퇴, 다른 표는 정상이에요</td></tr><tr><td><b>정확성</b></td><td>실제와 같나요</td><td>주소가 옛집이에요</td></tr><tr><td><b>적시성</b></td><td>필요할 때 최신 값이 있나요</td><td>지난달 재고가 그대로예요</td></tr></tbody></table></div><p>유효성과 정확성을 헷갈리기 쉬워요. 나이 칸에 35라고 적혀 있으면 <b>모양은 맞으니 유효</b>하지만, 진짜 나이가 53이면 <b>정확하지는 않아요</b>.</p><h3>어떻게 확인하나요</h3><ul><li><b>데이터 프로파일링(Data Profiling)</b>: 칸마다 빈 값의 수, 가장 작은 값과 큰 값, 값의 종류를 훑어 이상한 곳을 찾아요.</li><li><b>정규표현식</b>: "숫자 3자리-4자리-4자리"처럼 모양을 적어 어긋난 값을 찾아요.</li><li><b>업무 규칙 확인</b>: "배송일은 주문일보다 빠를 수 없다" 같은 규칙으로 찾아요.</li><li><b>합계 비교</b>: 옮기기 전과 뒤의 줄 수와 합이 같은지 봐요.</li></ul>
+<h2 class="sec">스스로 확인해 보기</h2><p class="s">답을 먼저 말해 본 다음 눌러서 확인하세요.</p><details class="chk"><summary>주소 "전주시 완산구"를 "전북"으로 바꿨어요. 어떤 변환일까요?</summary><p>일반화예요. 더 넓은 개념으로 바꿨어요.</p></details><details class="chk"><summary>성별 칸에 "남", "여" 말고 "3"이 들어 있어요. 어떤 품질 기준에 어긋날까요?</summary><p>유효성이에요. 정해진 값의 범위를 벗어났어요.</p></details><section class="key" id="key"><h2>핵심 정리</h2><p class="s">위에서 읽은 내용을 시험 직전에 다시 볼 수 있게 모았어요.</p><ul><li><b>다듬는 일</b>: 정제, 통합, 축소, 변환</li><li><b>변환 기술</b>: 평활화(잡음), 집계(요약), 일반화(넓은 개념), 정규화(구간), 속성 생성(새 변수)</li><li><b>프로파일링</b>: 칸마다 통계를 내어 이상한 값 찾기</li></ul><div class="scroll"><table><tbody><tr><th>품질 기준</th><th>열쇠가 되는 말</th></tr><tr><td><b>완전성</b></td><td>빠짐없이</td></tr><tr><td><b>유일성</b></td><td>겹침 없이</td></tr><tr><td><b>유효성</b></td><td>모양과 범위</td></tr><tr><td><b>일관성</b></td><td>서로 맞음</td></tr><tr><td><b>정확성</b></td><td>실제와 같음</td></tr><tr><td><b>적시성</b></td><td>늦지 않음</td></tr></tbody></table></div></section><div class="trap"><b class="h">시험에서 헷갈리는 점</b><ul><li>평활화는 잡음을 줄이는 것, 일반화는 넓은 개념으로 바꾸는 것이에요.</li><li>유효성은 정한 모양을 지키는 것이고 정확성은 실제와 같은 것이에요. 유효해도 정확하지 않을 수 있어요.</li><li>정제는 값을 고치는 일, 통합은 여러 데이터를 합치는 일이에요.</li></ul></div><div class="refs"><b>더 읽을 곳</b><ul><li><a href="https://pandas.pydata.org/docs/user_guide/reshaping.html" target="_blank" rel="noopener">pandas 공식 문서: 표 모양 바꾸기</a></li></ul></div>
+
+<h2 style="margin-top:44px">단원 문제 4개</h2><div class="q"><p class="t"><em>1번</em>날마다 들쭉날쭉한 기온을 7일 이동평균으로 바꿔 흐름을 부드럽게 했어요. 어떤 변환 기술일까요?</p><ol><li>일반화</li><li>집계</li><li>평활화</li><li>속성 생성</li></ol><details><summary>정답과 해설 보기</summary><div class="ex"><p class="v ok">정답은 3번이에요</p><p>평활화는 잡음을 줄여 값을 부드럽게 하는 변환이에요. 이동평균은 가까운 날들의 평균으로 바꾸니 들쭉날쭉함이 줄어요.</p><p><b>다른 보기는요?</b> 일반화는 주소를 시와 도로 바꾸듯 더 넓은 개념으로 바꿔요. 집계는 하루 값을 달마다 합치듯 요약해요. 속성 생성은 가진 변수로 새 변수를 만들어요.</p><div class="kw"><b>이 문제에 나온 말</b><dl class="wl"><div><dt>변수</dt><dd>사람이나 물건마다 달라지는 값이에요. 키, 점수, 기온이 모두 변수예요.</dd></div><div><dt>평균</dt><dd>값을 모두 더해서 개수로 나눈 것이에요.</dd></div><div><dt>잡음</dt><dd>뜻 없이 섞여 든 작은 오르내림이에요.</dd></div></dl></div></div></details></div><div class="q"><p class="t"><em>2번</em>회원의 생년월일 칸에 "2001-13-05"가 들어 있어요. 어떤 데이터 품질 기준에 어긋날까요?</p><ol><li>유일성</li><li>적시성</li><li>완전성</li><li>유효성</li></ol><details><summary>정답과 해설 보기</summary><div class="ex"><p class="v ok">정답은 4번이에요</p><p>유효성은 정해진 모양과 범위를 지키는지 보는 기준이에요. 13월은 있을 수 없는 값이라 유효하지 않아요.</p><p><b>다른 보기는요?</b> 유일성은 겹친 데이터가 없는지, 적시성은 필요할 때 최신 값이 있는지, 완전성은 빠진 값이 없는지를 봐요. 이 칸은 채워져 있으니 완전성의 문제는 아니에요.</p></div></details></div><div class="q"><p class="t"><em>3번</em>칸마다 빈 값의 수, 최솟값과 최댓값, 값의 종류를 훑어 이상한 곳을 찾는 일은?</p><ol><li>데이터 프로파일링</li><li>데이터 마이닝</li><li>데이터 마스킹</li><li>데이터 집계</li></ol><details><summary>정답과 해설 보기</summary><div class="ex"><p class="v ok">정답은 1번이에요</p><p>데이터의 통계와 모양을 조사해 품질 문제를 찾는 일을 데이터 프로파일링이라고 해요. 사람의 건강검진과 비슷해요.</p><p><b>다른 보기는요?</b> 데이터 마이닝은 데이터에서 쓸모 있는 규칙을 찾는 일이에요. 마스킹은 개인정보를 가리는 일, 집계는 값을 요약하는 일이에요.</p><div class="kw"><b>이 문제에 나온 말</b><dl class="wl"><div><dt>데이터 마이닝</dt><dd>많은 데이터에서 쓸모 있는 규칙을 찾는 일이에요.</dd></div></dl></div></div></details></div><div class="q"><p class="t"><em>4번</em>아래 코드의 결과로 알맞은 것은?</p><pre>import pandas as pd
+d = pd.DataFrame({'반': ['가', '나', '가', '나'],
+                  '점수': [80, 90, 60, 70]})
+print(d.groupby('반')['점수'].mean())</pre><ol><li>가 80, 나 90</li><li>가 70, 나 80</li><li>가 140, 나 160</li><li>가 75, 나 75</li></ol><details><summary>정답과 해설 보기</summary><div class="ex"><p class="v ok">정답은 2번이에요</p><p>groupby는 같은 값끼리 묶고 mean은 묶음마다 평균을 내요. 가는 (80 + 60) ÷ 2 = 70, 나는 (90 + 70) ÷ 2 = 80이에요.</p><p><b>다른 보기는요?</b> 80과 90은 묶음마다 처음 값이에요. 140과 160은 평균이 아니라 합이에요. 75는 반을 나누지 않은 전체 평균이에요.</p><div class="kw"><b>이 문제에 나온 말</b><dl class="wl"><div><dt>평균</dt><dd>값을 모두 더해서 개수로 나눈 것이에요.</dd></div></dl></div></div></details></div><div class="row"><a class="b p" href="../#u-2-1">답을 고르며 풀고 기록 남기기</a></div>
+<div class="row" style="justify-content:space-between;margin-top:28px"><a class="b" href="1-10.html">이전: 데이터 수집과 저장</a><a class="b" id="nu" href="2-2.html">다음: 결측값과 이상값 처리</a></div></article></div></main>
+<footer><div class="in">
+<p><b>빅분기랩</b>은 공부를 돕기 위해 무료로 여는 학습용 사이트예요. 광고, 판매, 유료 회원제 같은 수익 활동을 하지 않아요. 한국데이터산업진흥원이나 출판사와 관련이 없어요.</p>
+<p><a href="../#about">출처와 이용 안내</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSfXEPfFISLDy8AOEBQzgUBv45pSthUQLcS8sQ6rkcjVDrK91Q/viewform" target="_blank" rel="noopener">문의하기</a><a href="../#about">삭제·수정 요청</a><a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko">이용 조건 CC BY-NC 4.0</a><a href="https://www.dataq.or.kr">데이터자격검정</a></p>
+</div></footer>
+<script src="https://huuq1983.github.io/jeongcheogi-study/labs.js" defer></script>
+</body>
+</html>

@@ -43,3 +43,5 @@ window.UNITS = [
 ['4-7','분석결과 시각화','전하려는 내용에 맞는 그림을 골라요.',3],
 ['4-8','결과 활용과 모니터링','모형을 현장에 쓰고, 지켜보고, 다시 만들어요.',1],
 ].map(([id, t, sum, f]) => ({id, s: +id[0], t, sum, f}));
+// 본문 파일이 단원에 내용을 붙일 때 써요
+window.ADD = B => { for (const u of window.UNITS) if (B[u.id]) Object.assign(u, B[u.id]); };

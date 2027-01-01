@@ -151,9 +151,8 @@ html{scroll-padding-top:110px}.q{scroll-margin-top:110px}
 #wd h2,#ul h2{margin-top:26px}
 
 figure{margin:18px 0}figure svg{display:block;width:100%;max-width:600px;height:auto;background:var(--card);border:1px solid var(--line);border-radius:4px}figcaption{font-size:14px;color:var(--sub);margin-top:8px;max-width:44em}
-figure text{font:14px "IBM Plex Sans KR","Malgun Gothic",sans-serif;fill:var(--ink)}figure .ax{stroke:var(--sub);fill:none}figure .ln{stroke:var(--main);stroke-width:2.5;fill:none}figure .pt{fill:var(--main)}figure .rs{stroke:var(--no);stroke-width:2;stroke-dasharray:4 3}figure .rt{fill:var(--no);font-weight:700}
-.modes.five{grid-template-columns:repeat(5,minmax(0,1fr))}.modes.five a{padding-inline:16px}.modes [aria-disabled]{opacity:.55;cursor:default}.modes [aria-disabled]:hover{background:none}
-@media(max-width:860px){.modes.five{grid-template-columns:minmax(0,1fr)}}
+figure text{font:14px "IBM Plex Sans KR","Malgun Gothic",sans-serif;fill:var(--ink)}figure .ax{stroke:var(--sub);fill:none}figure .ln{stroke:var(--main);stroke-width:2.5;fill:none}figure .pt{fill:var(--main)}figure .rs{fill:none;stroke:var(--no);stroke-width:2;stroke-dasharray:4 3}figure .rt{fill:var(--no);font-weight:700}
+.modes [aria-disabled]{opacity:.55;cursor:default}.modes [aria-disabled]:hover{background:none}
 
 /* 빅분기랩에서 더한 모양 */
 figure .ar{fill:var(--pale)}
